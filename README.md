@@ -1,55 +1,61 @@
-<img src="assets/header.svg" width="100%" alt="Meghapranay Raparla. Backend systems and computer vision.">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/town-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/town-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/town-dark.svg">
+  <img src="assets/town-light.svg" width="100%" alt="An illustrated town by Meghapranay Raparla, backend systems and computer vision. A shop stands for SmartStore ERP, a factory for ForgeVision, a signal tower for CaseSignal, and three towers have 34 lit windows, one for each merged pull request.">
+</picture>
 
-I build software whose results can be checked: a store that never sells stock it doesn't have, a camera system that measures a bolt repeatably to a few microns, a support tool that shows why it linked two cases.
+## Welcome to my town
 
-I'm studying Computer Science at Amrita Vishwa Vidyapeetham and graduate in 2028. In 2026 I interned at Nordic Tech Design, in a five-person team building software that measures machined parts and finds surface defects. It caught a pit that manual inspection had missed.
+Every building here is something I've worked on, and the sun sets when you switch GitHub to dark mode.
+
+I'm a Computer Science student at Amrita Vishwa Vidyapeetham, graduating in 2028. I like problems where you can prove the answer: whether a store oversold, whether a measurement repeats, whether two support cases really share a cause. In 2026 I interned at Nordic Tech Design, in a five-person team building software that measures machined parts and finds surface defects. It caught a pit that manual inspection had missed.
 
 **[Portfolio](https://pranayr710.github.io/academic-portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/raparla-meghapranay/)**
 
-## Selected work
+## Inside the buildings
 
-<a href="https://github.com/pranayr710/SmartStore-ERP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smartstore-dark.svg"><img src="assets/smartstore-light.svg" width="100%" alt="Orders accepted for 10 items in stock: 85, 67 and 100 before the fix, 10 in every run after it."></picture></a>
+### 🏪 [SmartStore ERP](https://github.com/pranayr710/SmartStore-ERP)
 
-### [SmartStore ERP](https://github.com/pranayr710/SmartStore-ERP)
-
-A store backend that stays correct when everyone orders at once. I reproduced the overselling bug, compared four fixes on one and two servers, and showed why a Java lock stops working as soon as there is a second server.
+A store backend that never sells stock it doesn't have. With 10 items in stock and everyone ordering at once, the original code accepted 85, 67 and 100 orders in three runs. I compared four fixes on one and two servers and showed why a Java lock stops working as soon as there is a second server. After the fix, every run sold exactly 10.
 
 **Built with** Java, Spring Boot, MariaDB
 
-<br>
+### 🏭 [ForgeVision](https://github.com/pranayr710/forgevision)
 
-<a href="https://github.com/pranayr710/CaseSignal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/casesignal-dark.svg"><img src="assets/casesignal-light.svg" width="100%" alt="Illustration: five related support cases joined into one investigation, three unrelated ones left alone."></picture></a>
-
-### [CaseSignal](https://github.com/pranayr710/CaseSignal)
-
-Turns a burst of support cases into one investigation. It explains every link it suggests, leaves the decision to a person, and tracks which customers still need a reply after the outage ends.
-
-**Built with** Java 17, PostgreSQL, Salesforce
-
-<br>
-
-<a href="https://github.com/pranayr710/forgevision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/forgevision-dark.svg"><img src="assets/forgevision-light.svg" width="100%" alt="Standard deviation of length readings fell from 21 to 4 micrometres."></picture></a>
-
-### [ForgeVision](https://github.com/pranayr710/forgevision)
-
-Measures bolts and flags surface defects. Locating the calipers on the part, instead of at fixed positions, made length readings about five times more repeatable. A team project with [Himesh Reddy Konda](https://github.com/HimeshReddyKonda) and Pradhumna Rahatkar.
+A camera system that measures bolts and flags surface defects. Placing the calipers on the part, instead of at fixed positions, cut the spread of length readings from 21 µm to 4 µm (standard deviation). A team project with [Himesh Reddy Konda](https://github.com/HimeshReddyKonda) and Pradhumna Rahatkar.
 
 **Built with** C++, OpenCV, PyTorch
 
-## Open source
+### 📡 [CaseSignal](https://github.com/pranayr710/CaseSignal)
 
-<img src="assets/merged.svg" width="100%" alt="34 merged pull requests: 18 OpenCV, 12 CCExtractor, 4 Jenkins.">
+When one outage causes a burst of support cases, CaseSignal gathers them into one investigation. It explains every link it suggests, leaves the decision to a person, and tracks which customers still need a reply once the outage ends.
 
-Each square is a merged pull request. Three good ones to start with:
+**Built with** Java 17, PostgreSQL, Salesforce
 
-- **OpenCV:** [vectorized `cv::sum`](https://github.com/opencv/opencv/pull/30582) for 64-bit floating-point images.
-- **CCExtractor:** [stopped video units over 32 KB being dropped](https://github.com/CCExtractor/ccextractor/pull/2364), which affected caption extraction.
-- **Jenkins Git plugin:** [one unreadable job no longer blocks the rest](https://github.com/jenkinsci/git-plugin/pull/4012) when a commit notification arrives.
+## The 34 lit windows
 
-## What I work with
+Each yellow window is a pull request that was merged into someone else's project.
+
+| Tower | Windows | One to look at |
+|:--|:-:|:--|
+| 🟦 **OpenCV** | 18 | [Vectorized `cv::sum`](https://github.com/opencv/opencv/pull/30582) for 64-bit floating-point images |
+| 🟩 **CCExtractor** | 12 | [Stopped video units over 32 KB being dropped](https://github.com/CCExtractor/ccextractor/pull/2364), which affected captions |
+| 🟥 **Jenkins** | 4 | [One unreadable job no longer blocks the rest](https://github.com/jenkinsci/git-plugin/pull/4012) when a commit arrives |
+
+## Outside the town
+
+| Project | What it does |
+|:--|:--|
+| [NavDrishti](https://github.com/pranayr710/NavDrishti) | An offline Android guide that describes the surroundings aloud for blind pedestrians |
+| [Robotic arm](https://github.com/pranayr710/robo_arm) | STM32 firmware in C for a 4-joint arm that picks, places and writes letters from eye blinks |
+| [DayForge](https://github.com/pranayr710/DayForge) | A planner that runs on your own machine and helps you stay on the task you planned (team project) |
+| [Lumina](https://github.com/pranayr710/lumina) | Drag-and-drop workflows for camera, audio and AI models that run on your computer (team project) |
+
+## Toolbox
 
 | Area | Tools |
-|---|---|
-| **Languages** | Java, Python, C, C++, SQL, TypeScript |
-| **Backend** | Spring Boot, PostgreSQL, MariaDB, SQLite, Docker, JUnit |
-| **Vision** | OpenCV, PyTorch |
+|:--|:--|
+| Languages | Java, Python, C, C++, TypeScript, Kotlin, SQL |
+| Backend | Spring Boot, PostgreSQL, MariaDB, SQLite, Docker, JUnit |
+| Vision | OpenCV, PyTorch |
