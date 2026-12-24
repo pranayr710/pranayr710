@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-label="Meghapranay Raparla. Backend systems and computer vision.">
+<rect width="1080" height="220" rx="12" fill="#f3f6f8"/>
+<g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+<text x="56" y="106" font-size="46" font-weight="600" fill="#17242d">Meghapranay Raparla</text>
+<text x="56" y="148" font-size="23" fill="#4b5d69">Backend systems and computer vision</text>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M740 86v48h42v-48zM782 98h226q8 0 8 12t-8 12h-226z" stroke="#17242d" stroke-width="2.5"/>
+<path d="M880 98l8 24M896 98l8 24M912 98l8 24M928 98l8 24M944 98l8 24M960 98l8 24M976 98l8 24M992 98l8 24" stroke="#9aabb6" stroke-width="2"/>
+<path d="M740 150v26M1016 150v26M740 164h276M750 159l-10 5 10 5M1006 159l10 5-10 5" stroke="#b4472b" stroke-width="2.5"/>
+<path d="M724 74h20M734 64v20M1008 74h20M1018 64v20" stroke="#b4472b" stroke-width="2"/>
+</g>
+</svg>
